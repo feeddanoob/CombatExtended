@@ -490,6 +490,7 @@ pphhyy Sanguinary Animals   |
 Prestige Specialist Armours	|
 Prestige Vacsuit Set    |
 Progression Education    |
+Progression: Waste |
 Primitive Core |
 Primitive Workbenches |
 Project RimFactory - Materials |
@@ -515,6 +516,7 @@ ReBuild - Doors and Corners |
 Red Army (Continued) |
 Redcoat Apparel	|
 Recon Mechanoid |
+ReGrowth: Boiling |
 ReGrowth: Core |
 ReGrowth: Extinct Animals |
 ReGrowth: Wastelands |
@@ -671,6 +673,8 @@ Vanilla Furniture Expanded - Production	|
 Vanilla Furniture Expanded -  Security |
 Vanilla Furniture Expanded -  Factory |
 Vanilla Genetics Expanded   |
+Vanilla Gravship Expanded - Chapter 1  |
+Vanilla Gravship Expanded - Chapter 2  |
 Vanilla Ideology Expanded - Dryads  |
 Vanilla Ideology Expanded - Hats and Rags |
 Vanilla Ideology Expanded - Memes and Structures    |
