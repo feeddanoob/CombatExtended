@@ -334,7 +334,7 @@ Hunter Mechanoid |
 Huscarl - Power Armor   |
 Hyena (Continued) |
 Idhale Race	|
-Impact Weaponry	|
+Impact Weaponry - Reloaded	|
 Imperial Arsenal: Royal Warcasket 	|
 Imperial Attires 	|
 Individuality 	|
@@ -557,6 +557,7 @@ Rimsenal - Core |
 Rimsenal - Enhanced Vanilla |
 Rimsenal - Federation Faction Pack |
 Rimsenal - Feral Faction Pack |
+Rimsenal - Plants Pack |
 Rimsenal - Security Pack |
 Rimsenal - Spacer Faction Pack  |
 Rimsenal Xenotype Pack - Askbarn    |
