@@ -58,6 +58,7 @@ Mod |
 [Ry]Rimcraft Weaponry	|
 [RWY] Advanced Mechanoid Warfare    |
 [RWY] Dragon's Descent: Void Dwellers
+[sbz] Mechanoid Bench   |
 [SS] Maid Project	|
 [SYR] Harpy	|
 [SYR] Naga	|
@@ -77,6 +78,7 @@ ADE Advanced Turrets    |
 ADE Advanced Turrets +  |
 Advanced Mortar (Continued) |
 Advanced Mechanoids |
+Agent Armor |
 All-Tech Melee |
 Alpha Animals |
 Alpha Biomes |
@@ -178,6 +180,7 @@ Charge-Loading Lee-Enfield  |
 Chougou Mechs   |
 Civilization Beyond Earth Armor Sets    |
 Clay Soldier Race |
+Coilguns Addon  |
 Colonial Shuttle |
 Colony Leadership   |
 Combat Enthusiast’s Collection	|
@@ -200,7 +203,9 @@ Darkest Night SK Steam	|
 Darkest Rim: Apparel	|
 Deployable Turret   |
 Det's Energy Weapons    |
+Det's Xenotypes - Avaloi   |
 Det's Xenotypes - Boglegs   |
+Det's Xenotypes - Brawnum   |
 Det's Xenotypes - Half-foot   |
 Det's Xenotypes - Keshig   |
 Det's Xenotypes - Venators   |
@@ -214,6 +219,7 @@ Dlc collaboration - Void universe |
 DMWands |
 Dragons Descent    |
 Dragons!	|
+Dresses in the Rim    |
 Dubs Rimatomics |
 Dumbs' Dachshunds   |
 Dusk Armory   |
@@ -285,6 +291,7 @@ Frontline Collection  |
 FROG Suit Set   |
 Fuck it Unboomas Your Lope |
 Gas Traps And Shells	|
+Geist Xenotype	|
 Genetics! Mushkin    |
 Gestalt Engine  |
 Giddy-Up 2    |
@@ -303,6 +310,7 @@ Girls' Frontline Weapon Pack	|
 Glitter Tech	|
 Glitter Weaponry	|
 Gloomy Dragonian Race	|
+Goji's Fantasy Race: Merren	|
 GouRIMet	|
 Gravship Captain Set    |
 GREG	|
@@ -329,6 +337,7 @@ Heavy Truck |
 Heyra the Horned    |
 High Caliber	|
 High Tech Laboratory Facilities	|
+Highborn Xenotype	|
 Hive Armory |
 Hunter Mechanoid |
 Huscarl - Power Armor   |
@@ -349,6 +358,7 @@ Iron Harvest Pkp 17 "Eisenhans" Powerarmor	|
 Japanese Dogs   |
 Jernalk's Skeletal Legion (Continued)	|
 Jin-Roh Kerberos Panzer Cop Armor   |
+Kabouter Xenotype  |
 Kaiser Armory	|
 Kemomimihouse |
 Kemomimihouse Kz |
@@ -363,6 +373,7 @@ Kit's Industrial Weapons |
 Kit's Roman Weapons |
 Kit's VFE Weapons |
 Kobolds of the Rim  |
+Korg Xenotype  |
 Kurin HAR Edition	|
 Leeani Playable Race	|
 Lemolim Race    |
@@ -380,7 +391,6 @@ Martens - Nature's Most Adorable Assassins  |
 Mechadroids |
 Mechanized Armor Set    |
 Mechanitor Balance Tweaks      |
-[sbz] Mechanoid Bench   |
 Mechanoid Bench 2   |
 Mechanoid Bench 3   |
 Mechanoids Extraordinaire	|
@@ -418,6 +428,7 @@ Misc. Robots	|
 Misc. Turrets   |
 Misstall's Armor and Uniforms   |
 Moa |
+Molong Xenotype |
 Moonjelly Race  |
 More Archotech Garbage Continued  |
 More Archotech Implants |
@@ -479,6 +490,8 @@ Pandora: Frontier Remake |
 Paniel the Automata |
 Pawnbold Race   |
 Persona Warcasket Weapons   |
+Pesky's Bulwark Xenotype   |
+Pesky's Petrikin Xenotype   |
 Plasma Weapons Pack   |
 Polarisbloc - Security Force	|
 Poleepkwa Race	|
@@ -490,16 +503,18 @@ pphhyy's Lightless Empyrean |
 pphhyy Sanguinary Animals   |
 Prestige Specialist Armours	|
 Prestige Vacsuit Set    |
-Progression Education    |
-Progression: Waste |
 Primitive Core |
 Primitive Workbenches |
+Prim's Hair |
+Progression: Education    |
+Progression: Waste |
 Project RimFactory - Materials |
 Prostheses+ |
 Protoswords |
 PsiTech	|
 PsyBlasters |
 Pulsefire Turret (Continued)    |
+Pumpkinlass Veils and Scarves    |
 Pulse Weaponry  |
 RPG Adventure Flavour Pack  |
 Rabbie The Moonrabbit race	|
@@ -524,6 +539,7 @@ ReGrowth: Wastelands |
 Reinforced Mechanoid 2 (Continued) |
 Remote Detonator	|
 Remove Industrial Stuff |
+ReSplice Charmweavers |
 Revia Race |
 Revia Race - biotech |
 Rim Contractors Arsenal	|
@@ -543,7 +559,7 @@ Rim-Gnoblins	|
 Rim-Hivers!	|
 Rim-Hivers! - Biotech |
 Rim Flood	|
-Rim-Robots_	|
+Rim-Robots	|
 Rim-Shek	|
 RimCities   |
 RimFantasy - Medieval Overhaul Edition   |
@@ -571,11 +587,14 @@ Rimworld - Witcher Monster Hunt |
 Rimworld-Style Pilas and Bows Strapped with Grenades and Shells Extended    |
 Rimworld of Magic |
 Risk of Rain: UES Contact Light Armory (Continued) |
+River's Tribal Shoes |
 Robotic Servitude   |
 Rockmen race    |
 Roo Faun    |
 Roo Satyr    |
 Roo Satyr and Faun Xenotype Expanded    |
+Roo's Minotaur Xenotype    |
+Roo's Minotaur Xenotype Expanded   |
 Roren, People of Rorensia   |
 Royal Arsenal |
 Royal Arsenal - Speciality Weapons  |
@@ -584,6 +603,7 @@ Saclean Race    |
 Sanguinary Animals   |
 Save Our Ship 2	|
 SCP - Clothing Only	|
+Seraphim Xenotype Reborn    |
 Seren, from Stardust    |
 Sergals, Gnolls, Lions and Frogs	|
 Service Weapon (Continued) |
@@ -644,6 +664,8 @@ Twi'lek Race    |
 T's Conversion Staff |
 T's Samurai Faction |
 T's Wild Child Rags |
+UNAGI Another Duster Coat   |
+UNAGI Apparel MOD Winter clothing   |
 UNAGI Another Duster Coat   |
 Useless Clothes |
 Ushankas Glittertech Expansion  |
